@@ -1,5 +1,7 @@
 # SpotiDeck
 
+A pocket-sized Spotify controller built on a touchscreen ESP32 board. You can play, pause, skip, and see what's playing without opening a browser tab while doing your work.
+
 ** PSA: You will need a Spotify Premium account, playback control endpoints require Premium. ***
 
 # Current Features:
