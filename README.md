@@ -1,6 +1,6 @@
 # SpotiDeck
 
-** PSA: You'll need a Spotify Premium account, playback control endpoints require Premium. ***
+** PSA: You will need a Spotify Premium account, playback control endpoints require Premium. ***
 
 # Current Features:
 - Play / Pause Skip forward / back
